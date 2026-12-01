@@ -6,6 +6,8 @@ It's the fastest way to fill in recurring work, add comments to individual booki
 
 Let's go through the **Week** view step by step, from finding your way around the grid to submitting the finished week.
 
+![the Week sub-tab under Time tracking showing the toolbar, the timesheet grid with several project rows, the Daily total footer and the Suggestions for today rail](assets/logging-time-in-the-week-view--01-week-grid.png)
+
 # **🧭 Opening the Week View**
 
 ---
@@ -91,6 +93,8 @@ Cell comments allow you to attach a short note to an individual booking, for ins
 Cells with a comment show the icon permanently, so you can spot them at a glance.
 
 **Once the week is submitted, comments become read-only. You can still open them, but you'll only see a Close button.**
+
+![the comment popover open on a Week grid cell with a note typed in and the Cancel and Save buttons](assets/logging-time-in-the-week-view--03-cell-comment.png)
 
 # **✨ Booking Calendar Suggestions**
 

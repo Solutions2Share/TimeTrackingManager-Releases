@@ -25,6 +25,8 @@ Who reports to whom comes from **Kenjo** if your organization has connected it, 
 
 Navigate to **Analysis** > **My team** to get started.
 
+![the My team page under Analysis, showing the toolbar, the Kenjo banner, the four KPI cards and the Capture per person table](assets/team--01-my-team-overview.png)
+
 The toolbar at the top lets you choose what you're looking at:
 
 **1) Previous / Next** - The arrows move back or forward by one week or month.
@@ -77,6 +79,8 @@ The table contains the following columns:
 
 You can sort the table by clicking on the **Employee**, **Missing**, **Rate**, or **Last booking** column headers.
 
+![the Capture per person table with the With gaps filter active and the day dots legend underneath](assets/team--02-capture-table.png)
+
 # **👤 Viewing a Team Member**
 
 ---
@@ -86,6 +90,8 @@ Click on any person in the table to open their personal report.
 At the top, you'll see who they report to and whether that assignment comes from **Kenjo** or was set manually. The period toggle and arrows work just like on the team page.
 
 Four cards show their **Target**, **Captured** hours, **Missing** hours, and **Capture rate** for the period. If **Kenjo** reports absences, the **Target** card tells you how many days they were absent.
+
+![a team member's report with the four cards, the Bookings by day list, and the Distribution by project panel on the side](assets/team--03-member-report.png)
 
 The **Bookings by day** list walks through every day of the period. Each day carries a status, such as **complete**, the hours still missing, **No booking**, or the absence type from **Kenjo** (for instance **Vacation** or **Sick**). Underneath, you'll see each booking with its service type and description.
 

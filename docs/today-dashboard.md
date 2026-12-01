@@ -6,6 +6,8 @@ It's the first tab in the top navigation of **TimeTracking**, and you can handle
 
 Let's walk through each part of the **Dashboard**, followed by the **Book** and **Book by voice** buttons, which you'll find in the header on every page.
 
+![the Dashboard tab with the Live timer and Daily progress cards on top, Hours heatmap and Booked today below, and the right-hand rail showing Distribution today and Still open](assets/today-dashboard--01-overview.png)
+
 # **🗓️ Moving Between Days**
 
 ---
@@ -42,6 +44,8 @@ The elapsed time is rounded to the nearest tenth of an hour, and you'll always b
 
 💡**The timer keeps running when you switch to another tab or reload the page in the same browser, and it only resets once the booking is actually saved. If you cancel the dialog, your tracked time stays put.**
 
+![the Live timer card with the picker open, showing Recently used chips, the Projects column and the Service type column](assets/today-dashboard--02-timer-picker.png)
+
 # **🎯 Tracking Your Daily Progress**
 
 ---
@@ -67,6 +71,8 @@ The **Booked today** card lists every booking on the selected day, with the tota
 Click on any block or row to open **Edit booking**, where you can change the details and click on **Save**, or click on **Delete** to remove the booking.
 
 The **Distribution today** panel in the right rail breaks the same hours down per project, with the biggest project on top.
+
+![the Booked today card in Calendar view with several booking blocks, the hatched Break strip and the dashed Book from slot](assets/today-dashboard--03-booked-today.png)
 
 # **✨ Booking Open Suggestions**
 
@@ -133,6 +139,8 @@ The **Book** button in the header allows you to record time manually from any pa
 8. Optionally, add a **Note** about what you worked on and click on **Book**.
 
 **If the week you're booking into has already been submitted, the dialog tells you so and blocks the booking. Click on Reopen week right inside the dialog to unlock it.**
+
+![the Book time dialog opened from the header Book button, showing Manual and Book onto ticket, Project, Service type, Day chips, Duration chips and Note](assets/today-dashboard--04-book-time-dialog.png)
 
 # **🎙️ Booking by Voice**
 

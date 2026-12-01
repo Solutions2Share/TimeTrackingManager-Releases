@@ -20,6 +20,8 @@ What you'll see depends on your role:
 
 If none of these apply to you, the gear icon is hidden.
 
+![the Settings page with the left rail of sections, opened from the gear icon in the header](assets/settings--01-settings-rail.png)
+
 # **🌐 General**
 
 ---
@@ -57,6 +59,8 @@ Here's how to assign a role:
 **People only receive their rights after you've saved, and there must always be at least one administrator.**
 
 Switch to **Matrix** for a side-by-side view of every role and every right, marked as **Full access**, **Limited to own teams**, or **No access**.
+
+![the Permissions section in List view with the Time managers role selected and the Add person button visible](assets/settings--02-permissions.png)
 
 # **💶 Members**
 

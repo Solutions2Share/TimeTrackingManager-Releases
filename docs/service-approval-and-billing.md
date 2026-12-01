@@ -31,6 +31,8 @@ Navigate to the **Service approval** tab to get started.
 
 You can also open it for a single project. Click on **Service approval** in the report of any **Project**, and you'll land on the same page with a breadcrumb leading back to **Projects**.
 
+![the Service approval page with the project picker, period toggle, summary cards and booking table](assets/service-approval-and-billing--01-service-approval.png)
+
 Here's how to review the bookings of a project:
 
 1. Select the project you'd like to review from the **Project** picker. You can search by project name or client, and your favorites appear first.
@@ -66,6 +68,8 @@ Project fields that are marked **In PDF** also appear in the header of the docum
 
 If there's nothing to export, the panel tells you so with **No billable services in this period.** and the **Create PDF** button stays disabled.
 
+![the Proof of services as PDF panel opened from the Export PDF button, with the Include non-billable services checkbox](assets/service-approval-and-billing--03-export-pdf.png)
+
 # **💶 Using Billing**
 
 ---
@@ -93,6 +97,8 @@ A **Total** row at the bottom adds up all projects.
 **Only bookings that are billable on a billable project show up in Billing, so any change you make in Service approval is reflected here straight away.**
 
 If nothing billable was booked, you'll see a short message telling you there's no billable work for that period.
+
+![the Billing page under Analysis in the Month period, with several projects selected and the export buttons at the top](assets/service-approval-and-billing--04-billing-overview.png)
 
 # **📤 Exporting Billing Data**
 

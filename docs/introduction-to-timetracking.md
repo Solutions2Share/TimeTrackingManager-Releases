@@ -16,6 +16,8 @@ The **Dashboard** allows you to see your whole working day at a glance, includin
 
 You can start the **Live timer** on a **Project** and take over open events with a single click. The **Hours heatmap** shows how consistently you've booked over the last few weeks.
 
+![the Dashboard in the browser, showing Daily progress, Still open and the Hours heatmap](assets/introduction-to-timetracking--01-dashboard-overview.png)
+
 It's the first thing you'll see when you open **TimeTracking**. Your open hours are never more than a glance away.
 
 For example, if your morning "Jour fixe" shows up under **Still open** with a suggested **Project**, simply click on **Book**. That's it.
@@ -33,6 +35,8 @@ Overall, the **Dashboard** is a great starting point for every working day.
 The **Calendar** opens by default. You can switch between **Day** and **Week** mode, use **Book all suggestions**, and mark skipped meetings with **Didn't attend**.
 
 The **Week** view is a grid of **Project / Service type** rows. You type in hours per day, add comments, and click on **Submit week** once you're done.
+
+![the Calendar view in Day mode with the Day booking panel and suggestion chips on the events](assets/introduction-to-timetracking--02-calendar-day-booking.png)
 
 Once you tick **Always assign like this** while booking an event, similar events go to the same **Project** automatically.
 
@@ -74,6 +78,8 @@ Overall, **Planning** is great for keeping capacity and commitments in balance.
 
 You can filter by **All**, **Company-wide**, **My favorites**, and **Archived**. Each project's workspace has **Overview**, **Areas**, **Tasks**, **Notes**, **RACI**, and **Progress** tabs.
 
+![the Projects list with the scope filters and a selected project's details on the right](assets/introduction-to-timetracking--03-projects-list.png)
+
 **Administrators**, **Time managers**, and project owners edit projects. Project members can also work on **Tasks**.
 
 For example, add "EUM" under **Abbreviations & keywords**. Every calendar event with "EUM" in its title is then suggested for that **Project**.
@@ -91,6 +97,8 @@ Overall, **Projects** are the backbone of your time data.
 **Reports** cover your **Week** or **Month**, including **Billability** and your monthly goal. You can export them with **CSV / Excel**.
 
 **My team** shows the **Team capture rate**, **Missing hours**, and **People with gaps**. **Billing** lists the billable hours and **Amount** per **Project**, ready as **CSV (all bookings)** or **All PDFs (ZIP)**.
+
+![the Reports view for the current week with the KPI cards and the Billability chart](assets/introduction-to-timetracking--04-reports-week.png)
 
 What you see depends on your role. Everyone gets **Reports**. People with direct reports also get **My team**, and **Administrators** and **Time managers** get **Billing** too.
 
@@ -141,6 +149,8 @@ Overall, **Settings** let you set the rules once and leave the rest to the app.
 The mobile layout allows you to book time from your phone with the same account and data.
 
 Once the window gets narrow enough, **TimeTracking** switches to a bottom tab bar. You'll find **Dashboard**, **Calendar**, **Projects**, and **Approval** there, plus a big microphone button for **Book by voice**.
+
+![the mobile layout on a phone, showing the Dashboard with the bottom tab bar and the microphone button](assets/introduction-to-timetracking--05-mobile-dashboard.png)
 
 Quick buttons for **Reports** and **Book** sit at the top of most screens.
 

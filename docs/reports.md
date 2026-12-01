@@ -8,6 +8,8 @@ You'll find **Reports** under **Analysis** > **Reports** in the top navigation o
 
 Let's explore each part of the dashboard so you know exactly what you're looking at.
 
+![the full Reports dashboard in the Week period, opened from Analysis > Reports in the top navigation](assets/reports--01-reports-dashboard.png)
+
 # **📅 Choosing the Period**
 
 ---
@@ -69,6 +71,8 @@ The header of the chart tells you how many hours are missing and on how many day
 
 Click on **Add entry** under any day with a gap to open the booking dialog with that day already filled in.
 
+![the Hours logged per day chart in the Week period, with one day showing a Missing gap and the Add entry link underneath](assets/reports--02-week-gaps.png)
+
 Once you switch to the **Month** period, the chart is replaced by the **Hours heatmap · last 4 weeks**. Each row is a calendar week and each cell is a workday, shaded darker the more hours you've logged on it.
 
 # **🍩 Billability and Team Challenge**
@@ -90,6 +94,8 @@ Next to it, the **Team challenge** card turns timely booking into a friendly com
 The card shows the team's current percentage against that goal, the days left in the month, and the **Longest streak of complete days** for the top four people. If you're not among them, your own rank appears at the bottom.
 
 💡**Full-day absences such as vacation or sickness don't count against anyone, and only people who've booked at least once in the month take part.**
+
+![the Billability donut card next to the Team challenge card with the streak leaderboard](assets/reports--03-billability-challenge.png)
 
 # **📁 Projects Table**
 
@@ -114,6 +120,8 @@ The **Projects · budget & revenue** table lists every project you've booked tim
 A **Total** row at the bottom adds everything up.
 
 Click on the chart icon (**Open project report**) in a row to jump to the full report of that project. You'll find more on that in the **[Projects](projects.md)** article.
+
+![the Projects · budget & revenue table with one row expanded to show the drilldown panel](assets/reports--04-project-table.png)
 
 # **🔎 Drilling Into a Project**
 

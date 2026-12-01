@@ -110,6 +110,8 @@ If you'd rather enter time by hand, here's how:
 
 5. Click on **Book**.
 
+![the Book time dialog opened from the header Book button, with Project, Service type, Day, Duration and Note filled in](assets/getting-started-in-teams--04-book-time-dialog.png)
+
 **If no projects show up, ask your administrator or time manager to create one under Projects first.**
 
 # **🏅 Final Results**

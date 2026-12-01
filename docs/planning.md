@@ -66,6 +66,8 @@ If an **Assignment** belongs to a **Project** you aren't allowed to see, it show
 
 ---
 
+![the Plan assignment dialog with Person, Project, From, To, h/day and Note filled in](assets/planning--02-plan-assignment-dialog.png)
+
 Here's how you can plan an **Assignment** by hand:
 
 1. Navigate to **Planning** > **Resource planning**.

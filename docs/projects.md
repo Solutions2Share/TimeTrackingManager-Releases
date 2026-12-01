@@ -10,6 +10,8 @@ Let's go through the list, the project setup, and both of these views together, 
 
 ---
 
+![the Projects tab with the Favorites strip, projects grouped by client and one project selected in the detail panel on the right](assets/projects--01-project-list.png)
+
 Navigate to **Projects** in the top navigation. You'll see your **Projects** grouped by **Client**, with a detail panel on the right.
 
 You can use the search field (**Search project or client**) or switch between these filters:
@@ -43,6 +45,8 @@ Once you click on a row, you'll see its details on the right. Here's what the de
 # **✅ Creating Projects**
 
 ---
+
+![the New project dialog with Project name, Client, Abbreviations & keywords, Parent project, Budget (hours), Visibility, Color and Billable](assets/projects--02-new-project-dialog.png)
 
 **Only Administrators and Time Managers can create and delete Projects.**
 
@@ -105,6 +109,8 @@ On the **Overview** tab of the **Project plan**, Administrators and Time Manager
 # **📊 Project Report**
 
 ---
+
+![the project Report with KPI cards, the Hours over time chart, Status & forecast and Hours by person](assets/projects--04-project-report.png)
 
 Click on **Open report** in the detail panel, or on the chart icon in the list. If you can see a **Project**, you can open its **Report**.
 

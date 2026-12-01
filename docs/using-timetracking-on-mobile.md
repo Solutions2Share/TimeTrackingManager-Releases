@@ -18,6 +18,8 @@ You don't need to change any setting. If you rotate your phone or resize the win
 
 💡**The mobile layout focuses on booking and reviewing time; cell editing in the Week View stays on the desktop layout.**
 
+![the TimeTracking web app at phone width on the Dashboard tab, showing the greeting header, the hero card and the bottom tab bar with the raised microphone button](assets/using-timetracking-on-mobile--01-mobile-shell.png)
+
 # **🧭 Navigating The App**
 
 ---
@@ -68,6 +70,8 @@ If a meeting shows **Project unclear**, select it to open the **Book time** shee
 
 Below that, **Booked today** lists everything you've logged so far, and **Add** opens the **Book time** sheet.
 
+![the mobile Dashboard at phone width with a running Live Timer, the project chips below it and the From your calendar list](assets/using-timetracking-on-mobile--02-dashboard-timer.png)
+
 # **📅 Booking From The Calendar**
 
 ---
@@ -89,6 +93,8 @@ The status row tells you how many events are **booked** and how many are still *
 Calendar bookings use the meeting's real start and end times. All-day events are booked from 09:00 to 17:00.
 
 If you skipped a meeting, select **Didn't attend**. It won't be booked and won't count as open, and you can select **Attended** to undo it.
+
+![the mobile Calendar tab at phone width with the Assign project sheet open over a meeting](assets/using-timetracking-on-mobile--03-calendar-assign.png)
 
 # **🗓️ Reviewing Your Week**
 
@@ -126,6 +132,8 @@ The **Approval** tab allows you to review this week's bookings on a project and 
 
 The change is saved right away. Bookings on internal projects can't be marked as billable.
 
+![the mobile Approval tab at phone width with the project picker, the totals and booking cards with billable toggles](assets/using-timetracking-on-mobile--04-approval.png)
+
 # **📊 Checking Reports**
 
 ---
@@ -155,6 +163,8 @@ Here's how you can book time with it:
 5. Add a **Note** if you'd like, then select the **Book** button at the bottom.
 
 **If the week has already been submitted, you'll need to reopen it before you can book more time.**
+
+![the Book time sheet at phone width with Quick book suggestions, project, day buttons and duration presets](assets/using-timetracking-on-mobile--05-book-sheet.png)
 
 # **🎙️ Booking By Voice**
 

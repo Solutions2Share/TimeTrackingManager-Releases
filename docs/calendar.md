@@ -8,6 +8,8 @@ It's the default view under **Time tracking**, and it's where most of your day's
 
 Let's take a look at how the **Calendar** is laid out and how you can book events from it.
 
+![the Calendar sub-tab under Time tracking in Day mode, showing the Events · Outlook column with matched and unmatched events, the Booked column, and the Day booking panel on the right](assets/calendar--01-day-view.png)
+
 # **🧭 Finding Your Way Around**
 
 ---
@@ -41,6 +43,8 @@ Under the date, you'll also see how many events the selected range holds.
 A line marks the current time when you're looking at today, and days of absence are shaded.
 
 **Week** mode shows the whole week as a grid. Click on any event to assign it to a project in the panel on the right and book it.
+
+![the Calendar in Week mode with the All, To book and Booked filters, the Weekend toggle and the Book all suggestions button](assets/calendar--02-week-view.png)
 
 # **🔎 Understanding Event Suggestions**
 
