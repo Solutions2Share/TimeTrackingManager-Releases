@@ -8,4 +8,6 @@
 
 **Installation:** DMG laden, öffnen, App in den Ordner „Programme" ziehen.
 
-*Hinweis: Die von GitHub automatisch angezeigten „Source code"-Archive an jedem Release enthalten nur dieses README — der Quellcode der App ist nicht Teil dieses Repos.*
+**Hilfe:** Die Anleitungen zu TimeTracking (Web, Teams, macOS, Windows) liegen unter [docs/](docs/README.md) (Englisch).
+
+*Hinweis: Die von GitHub automatisch angezeigten „Source code"-Archive an jedem Release enthalten nur dieses README und die Hilfeartikel — der Quellcode der App ist nicht Teil dieses Repos.*
